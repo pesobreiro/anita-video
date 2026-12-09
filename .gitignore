@@ -1,0 +1,45 @@
+# Ambientes virtuais e dependências
+.venv/
+env/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Ficheiros temporários de build e caches
+build_temp/
+**/build_temp/
+concat_list.txt
+**/concat_list.txt
+*concat_list.txt
+**/preview_concat_list.txt
+gfpgan/
+
+# Media global temporária
+*.mp4
+*.mkv
+*.mov
+*.avi
+*.mp3
+*.wav
+*.aac
+*.vtt
+
+# Exceção explícita: permitir ficheiros de exemplo completos
+!examples/**
+examples/**/*.txt
+examples/**/build_temp/
+examples/**/concat_list.txt
+
+# Node / Slidev
+node_modules/
+.slidev/
+
+# IDE e sistema
+.vscode/
+.idea/
+.DS_Store
+*.swp
+

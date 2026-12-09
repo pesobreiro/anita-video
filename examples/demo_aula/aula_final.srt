@@ -1,0 +1,16 @@
+1
+00:00:00,000 --> 00:00:17,112
+Bem-vindos à nossa aula sobre validação temporal em estratégias quantitativas. Hoje vamos analisar por que razão a validação cruzada tradicional falha nos mercados financeiros e como o método TimeSeriesSplit garante a integridade causal dos nossos testes out-of-sample.
+
+2
+00:00:17,112 --> 00:00:33,504
+Observem o código no painel da direita. A cada nova iteração do TimeSeriesSplit, o conjunto de teste situa-se estritamente à frente no tempo em relação aos dados de treino. Desta forma, eliminamos qualquer hipótese de lookahead bias.
+
+3
+00:00:33,504 --> 00:00:53,736
+Reparem atentamente nesta tabela de resultados out-of-sample. Ocultámos o orador neste slide específico para permitir a visualização integral de todas as métricas comparativas e do drawdown máximo. Notem como o K-Fold aleatório colapsa de dois vírgula quarenta e cinco para zero vírgula quarenta e dois.
+
+4
+00:00:53,736 --> 00:01:08,904
+Para concluir esta sessão, reposicionámos o orador no canto inferior esquerdo para não cobrir a lista de melhores práticas. Lembrem-se que uma avaliação temporal honesta é a única garantia de sobrevivência das vossas estratégias em live trading.
+

@@ -1,0 +1,38 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "anita"
+version = "0.1.0"
+description = "Gerador autónomo de vídeo-aulas e apresentações com voz PT-PT, Slidev, avatar PiP e legendas"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+    { name = "Pedro Sobreiro" }
+]
+dependencies = [
+    "edge-tts>=7.0.0",
+    "pyyaml>=6.0",
+    "pillow>=10.0.0",
+    "click>=8.1.0",
+    "numpy>=2.2.6",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+]
+
+[project.scripts]
+anita = "anita.cli:main"
+build-lecture = "anita.pipeline:main_cli"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/anita"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+pythonpath = ["src"]
